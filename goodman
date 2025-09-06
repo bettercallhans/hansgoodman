@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Defensa Penal | Abogado Penalista</title>
+  <style>
+    /* Estilos generales */
+    body { 
+      margin:0; 
+      font-family: 'Arial', sans-serif; 
+      background:#f8f9fa; 
+      color:#2c3e50; 
+    }
+
+    header {
+      background:#1a1a2e;
+      color:white;
+      padding:20px;
+      text-align:center;
+    }
+
+    header h1 {
+      margin:0;
+      font-size:2rem;
+    }
+
+    nav {
+      margin-top:10px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color:white;
+      text-decoration:none;
+      font-weight:bold;
+    }
+
+    nav a:hover {
+      color:#f1c40f;
+    }
+
+    section {
+      padding:50px 20px;
+      max-width:1000px;
+      margin:auto;
+    }
+
+    section h2 {
+      color:#1a1a2e;
+      margin-bottom:20px;
+      text-align:center;
+    }
+
+    .servicios {
+      display:grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap:20px;
+    }
+
+    .card {
+      background:white;
+      padding:20px;
+      border-radius:10px;
+      box-shadow:0 4px 8px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .contacto {
+      text-align:center;
+    }
+
+    .btn-whatsapp {
+      display:inline-block;
+      background:#25d366;
+      color:white;
+      padding:15px 25px;
+      border-radius:50px;
+      font-weight:bold;
+      text-decoration:none;
+      font-size:1.1rem;
+    }
+
+    .btn-whatsapp:hover {
+      background:#1ebe57;
+    }
+
+    footer {
+      background:#1a1a2e;
+      color:white;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    footer p {
+      margin:5px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>Dr. [Tu Nombre Completo]</h1>
+    <p>Abogado Penalista - Defensa Penal Estratégica</p>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#sobre">Sobre mí</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio">
+    <h2>Defensa Penal en Todo Bolivia</h2>
+    <p style="text-align:center; font-size:1.2rem;">
+      Defensa legal con experiencia, ética y compromiso.  
+      Atención inmediata a detenidos y procesos penales.
+    </p>
+    <div style="text-align:center; margin-top:20px;">
+      <a class="btn-whatsapp" href="https://wa.me/591XXXXXXXX" target="_blank">📱 Consulta Inmediata por WhatsApp</a>
+    </div>
+  </section>
+
+  <!-- SERVICIOS -->
+  <section id="servicios">
+    <h2>Áreas de Especialización</h2>
+    <div class="servicios">
+      <div class="card">
+        <h3>Delitos de Drogas</h3>
+        <p>Defensa en casos de consumo personal, tráfico y microtráfico.</p>
+      </div>
+      <div class="card">
+        <h3>Homicidios y Delitos Graves</h3>
+        <p>Representación en investigaciones y juicios de alta complejidad.</p>
+      </div>
+      <div class="card">
+        <h3>Violencia Familiar</h3>
+        <p>Asistencia en denuncias y defensa técnica en audiencias cautelares.</p>
+      </div>
+      <div class="card">
+        <h3>Apelaciones y Recursos</h3>
+        <p>Interposición de recursos constitucionales y apelaciones penales.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+  <section id="sobre">
+    <h2>Sobre mí</h2>
+    <p>
+      Soy abogado penalista con amplia experiencia en procesos penales en todo el país.  
+      Especialista en estrategias de defensa que buscan resultados efectivos para mis clientes.  
+      Mi compromiso es proteger sus derechos en cada etapa del proceso.
+    </p>
+    <p><strong>Registro Profesional:</strong> RPA 9181102PHUQ</p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contacto">
+    <h2>Contacto</h2>
+    <p>📍 Dirección: [Tu dirección o ciudad, Bolivia]</p>
+    <p>📧 Correo: <a href="mailto:tuemail@ejemplo.com">tuemail@ejemplo.com</a></p>
+    <p>📞 Teléfono: +591 XXX XXX XX</p>
+    <a class="btn-whatsapp" href="https://wa.me/591XXXXXXXX" target="_blank">📱 Hablar por WhatsApp</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 - Dr. [Tu Nombre Completo], Abogado Penalista</p>
+    <p>Defensa Penal Estratégica | Confianza y Compromiso</p>
+  </footer>
+
+</body>
+</html>
